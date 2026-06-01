@@ -1,0 +1,9 @@
+.env.local
+.env.production.local
+node_modules/
+dist/
+.DS_Store
+*.log
+.vercel
+ios/
+android/
