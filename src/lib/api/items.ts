@@ -96,7 +96,7 @@ export async function updateItem(
 
 /**
  * Soft-delete an item (sets status to 'inactive').
- * CtrlYard never hard-deletes — use soft deletes instead.
+ * Prefer soft deletes over hard deletes — keeps audit trails intact.
  */
 export async function deleteItem(id: string): Promise<void> {
     const { error } = await supabase

@@ -2,7 +2,7 @@
 
 A production-grade starter template for building **mobile-first SaaS apps** with Vite, React, TypeScript, Supabase, and Capacitor.
 
-Battle-tested in production at [CtrlYard](https://ctrlyard.com) — extracted and generalized as a reusable foundation.
+Battle-tested in production — extracted and generalized as a reusable foundation.
 
 ## What This Is
 
@@ -203,7 +203,7 @@ const { items, isLoading, sentinelRef } = usePaginatedQuery(
 
 ## Credits
 
-Extracted from [CtrlYard](https://ctrlyard.com) — HOA management platform.
+Battle-tested architecture patterns extracted from a production SaaS product.
 
 ## License
 
